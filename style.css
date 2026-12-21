@@ -1,0 +1,154 @@
+
+* {
+  box-sizing: border-box;
+}
+/*2. Typography and colours */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif; /* fallback after first choice */
+  line-height: 1.6; /* plain number, no unit */
+  background-color: #eef1f6;
+  color: #1f2937;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #123a6b;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 1.1rem;
+  color: #123a6b;
+}
+
+/* ===== 3. Header and navigation ===== */
+header {
+  background-color: #123a6b;
+  color: #ffffff;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+header p {
+  margin: 4px 0 16px;
+}
+
+nav {
+  display: flex; /* nav is the parent of the links */
+  justify-content: center;
+  gap: 24px;
+}
+
+nav a {
+  color: #cdc5c5;
+  text-decoration: none;
+  padding: 6px 4px;
+}
+
+nav a:hover {
+  color: #a69368;
+  border-bottom: 2px solid #ffd166;
+}
+
+/* ===== 4. Box model ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto; /* auto left/right centres the block */
+  padding: 0 16px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #d5dbe5;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.profile-photo {
+  display: block;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%; /* 50% on a square makes it round */
+  object-fit: cover;
+}
+
+footer {
+  background-color: #dde6f5;
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+}
+
+a {
+  color: #1a56b0;
+}
+
+/* ===== 5. Flexbox layout ===== */
+.interests-wrapper {
+  display: flex;
+  flex-wrap: wrap; /* drops onto separate lines when narrow */
+  gap: 24px;
+}
+
+.interests-box {
+  flex: 1 1 250px; /* grow, shrink, starting width */
+}
+
+/* ===== 6. Table and form ===== */
+table {
+  width: 100%;
+  border-collapse: collapse; /* joins the double borders */
+}
+
+th,
+td {
+  border: 1px solid #b8c2d1;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+ background-color: #123a6b;
+ color: #ffffff;
+}
+
+.field {
+  width: 100%; /* class so radios/checkboxes are NOT affected */
+  padding: 8px;
+  border: 1px solid #b8c2d1;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.field:focus {
+  outline: none;
+  border-color: #1a56b0;
+  box-shadow: 0 0 0 3px rgba(26, 86, 176, 0.25);
+}
+
+fieldset {
+  border: 1px solid #b8c2d1;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.send-btn {
+  background-color: #123a6b;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background-color: #1a56b0;
+}
